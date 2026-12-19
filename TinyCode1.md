@@ -58,7 +58,7 @@ http://sprott.physics.wisc.edu/midi/
 # 下载网站图片 http://superuser.com/questions/434295/how-to-download-all-images-from-a-website-not-webpage-using-the-terminal
 wget -r -l4 -H -t1 -nd -N -np -A=.jpg,.png,.gif -erobots=off  http://www.chromeexperiments.com/
 
-# 下载最新 Chromium snashot chrome-win32.zip
+# 下载最新 Chromium snapshot chrome-win32.zip
 wget http://commondatastorage.googleapis.com/chromium-browser-snapshot/Win/`wget -q http://commondatastorage.googleapis.com/chromium-browser-snapshot/Win/LAST_CHANGE -O-`/chrome-win32.zip
 
 ### 命令行直接下载JDK
